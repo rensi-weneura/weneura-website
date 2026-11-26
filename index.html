@@ -240,42 +240,26 @@
                   Development</a></li>
               <li><a href="/services/software-development/odoo-erp-development/" class="mega-item-link">Odoo ERP
                   Development &amp; Implementation</a></li>
-              <li><a href="/services/software-development/mobile-application-development/" class="mega-item-link">App Development</a></li>
-              
+              <li><a href="/services/software-development/mobile-application-development/" class="mega-item-link">App
+                  Development</a></li>
+
             </ul>
           </div>
 
           <!-- 3. Hardware & Automation -->
           <div class="col-lg col-md-6 mega-col-block">
             <a href="/services/hardware-automation/" class="mega-category-title text-decoration-none d-block">Hardware
-              &amp; Automation</a>
+              &amp; Computer Vision</a>
             <div class="mega-category-line"></div>
             <ul class="list-unstyled mb-0 d-flex flex-column gap-1">
-              <li><a href="/services/hardware-automation/" class="mega-item-link">Weight Scale Sensors</a></li>
-              <li><a href="/services/hardware-automation/" class="mega-item-link">IR Sensor Solutions</a></li>
-              <li><a href="/services/hardware-automation/" class="mega-item-link">Thermal Sensor Solutions</a></li>
-              <li><a href="/services/hardware-automation/" class="mega-item-link">RTC Solutions for Casting
-                  Industries</a></li>
-              <li><a href="/services/hardware-automation/" class="mega-item-link">Custom Industrial Automation</a></li>
-              <li><a href="/services/hardware-automation/" class="mega-item-link">Custom Sensor Development for
-                  Manufacturing</a></li>
+              <li><a href="/services/hardware-computer-vision/object-detection/" class="mega-item-link">Object
+                  Detection</a></li>
+              <li><a href="/services/hardware-computer-vision/sensor-solutions/" class="mega-item-link">Sensor
+                  Solutions</a></li>
+
             </ul>
           </div>
 
-          <!-- 4. Computer Vision -->
-          <div class="col-lg col-md-6 mega-col-block">
-            <a href="/services/computer-vision/" class="mega-category-title text-decoration-none d-block">Computer
-              Vision</a>
-            <div class="mega-category-line"></div>
-            <ul class="list-unstyled mb-0 d-flex flex-column gap-1">
-              <li><a href="/services/computer-vision/" class="mega-item-link">High-Speed Camera Integration</a></li>
-              <li><a href="/services/computer-vision/" class="mega-item-link">Object Detection</a></li>
-              <li><a href="/services/computer-vision/" class="mega-item-link">Object Counting</a></li>
-              <li><a href="/services/computer-vision/" class="mega-item-link">Automated Quality Inspection</a></li>
-              <li><a href="/services/computer-vision/" class="mega-item-link">Industrial Visual Inspection Systems</a>
-              </li>
-            </ul>
-          </div>
           <!-- 5. AI Development -->
           <div class="col-lg col-md-6 mega-col-block">
             <div class="mega-category-title text-decoration-none d-block">AI
@@ -285,7 +269,7 @@
               <li><a href="/services/ai-development/custom-ai-development/" class="mega-item-link">Custom AI
                   Development</a></li>
               <li><a href="/services/ai-development/ai-consultancy" class="mega-item-link">AI Consultancy</a></li>
-              
+
             </ul>
           </div>
 
@@ -332,29 +316,56 @@
             </a>
           </li>
           <li>
-            <a href="/services/"
-              class="offcanvas-nav-link d-flex align-items-center justify-content-between py-2 text-decoration-none"
-              data-bs-toggle="collapse" data-bs-target="#offcanvasServicesSubmenu" aria-expanded="false" role="button">
-              <span>Services</span>
-              <i class="bi bi-chevron-down small text-muted offcanvas-chevron"></i>
+            <a href="#" class="offcanvas-nav-link d-flex align-items-center justify-content-between py-2 text-decoration-none"
+              data-bs-toggle="collapse" data-bs-target="#offcanvasServicesSubmenu" aria-expanded="false"
+              aria-controls="offcanvasServicesSubmenu" role="button">
+              <span>Services</span><i class="bi bi-chevron-down small text-muted offcanvas-chevron"></i>
             </a>
             <div class="collapse offcanvas-submenu ps-3 pe-1 pt-1 pb-2" id="offcanvasServicesSubmenu">
-              <ul class="list-unstyled d-flex flex-column gap-1 mb-0 border-start ps-3 mt-1">
-                <li><a href="/services/" class="offcanvas-sub-link py-1 d-block fw-semibold text-primary">Explore All
-                    Services &rarr;</a></li>
-                <li><a href="/services/robotics-industrial-automation/"
-                    class="offcanvas-sub-link py-1 d-block text-secondary">Robotics &amp; Industrial Automation</a></li>
-                <li><a href="/services/software-development/custom-erp-development/"
-                    class="offcanvas-sub-link py-1 d-block text-secondary">Custom ERP Development</a></li>
-                <li><a href="/services/software-development/odoo-erp-development/"
-                    class="offcanvas-sub-link py-1 d-block text-secondary">Odoo ERP Development</a></li>
-                <li><a href="/services/hardware-automation/"
-                    class="offcanvas-sub-link py-1 d-block text-secondary">Hardware &amp; Automation</a></li>
-                <li><a href="/services/computer-vision/" class="offcanvas-sub-link py-1 d-block text-secondary">Computer
-                    Vision</a></li>
-                <li><a href="/services/ai-development/" class="offcanvas-sub-link py-1 d-block text-secondary">AI
-                    Development</a></li>
-              </ul>
+              <div id="offcanvasServiceGroups" class="offcanvas-service-groups">
+                <button class="offcanvas-sub-link offcanvas-service-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#offcanvasRoboticsSubmenu" aria-expanded="false" aria-controls="offcanvasRoboticsSubmenu">
+                  <span>Robotics &amp; Industrial Automation</span><i class="bi bi-chevron-down offcanvas-service-chevron"></i>
+                </button>
+                <div class="collapse" id="offcanvasRoboticsSubmenu" data-bs-parent="#offcanvasServiceGroups">
+                  <ul class="list-unstyled d-flex flex-column gap-1 border-start ps-3 ms-2 mb-2">
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">6-Axis Robotic Systems</a></li>
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">Automated Guided Vehicles (AGVs)</a></li>
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">Robotic Welding Systems</a></li>
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">Collaborative Robots (Cobots)</a></li>
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">Robotic Palletizing Systems</a></li>
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">Special Purpose Machines (SPM)</a></li>
+                  </ul>
+                </div>
+                <button class="offcanvas-sub-link offcanvas-service-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#offcanvasSoftwareSubmenu" aria-expanded="false" aria-controls="offcanvasSoftwareSubmenu">
+                  <span>Software Development</span><i class="bi bi-chevron-down offcanvas-service-chevron"></i>
+                </button>
+                <div class="collapse" id="offcanvasSoftwareSubmenu" data-bs-parent="#offcanvasServiceGroups">
+                  <ul class="list-unstyled d-flex flex-column gap-1 border-start ps-3 ms-2 mb-2">
+                    <li><a href="/services/software-development/custom-erp-development/" class="offcanvas-sub-link py-1 d-block">Custom ERP Development</a></li>
+                    <li><a href="/services/software-development/odoo-erp-development/" class="offcanvas-sub-link py-1 d-block">Odoo ERP Development</a></li>
+                    <li><a href="/services/software-development/mobile-application-development/" class="offcanvas-sub-link py-1 d-block">App Development</a></li>
+                  </ul>
+                </div>
+                <button class="offcanvas-sub-link offcanvas-service-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#offcanvasHardwareSubmenu" aria-expanded="false" aria-controls="offcanvasHardwareSubmenu">
+                  <span>Hardware &amp; Computer Vision</span><i class="bi bi-chevron-down offcanvas-service-chevron"></i>
+                </button>
+                <div class="collapse" id="offcanvasHardwareSubmenu" data-bs-parent="#offcanvasServiceGroups">
+                  <ul class="list-unstyled d-flex flex-column gap-1 border-start ps-3 ms-2 mb-2">
+                    <li><a href="/services/hardware-computer-vision/object-detection/" class="offcanvas-sub-link py-1 d-block">Object Detection</a></li>
+                    <li><a href="/services/hardware-computer-vision/sensor-solutions/" class="offcanvas-sub-link py-1 d-block">Sensor Solutions</a></li>
+                  </ul>
+                </div>
+                <button class="offcanvas-sub-link offcanvas-service-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#offcanvasAiSubmenu" aria-expanded="false" aria-controls="offcanvasAiSubmenu">
+                  <span>AI Development</span><i class="bi bi-chevron-down offcanvas-service-chevron"></i>
+                </button>
+                <div class="collapse" id="offcanvasAiSubmenu" data-bs-parent="#offcanvasServiceGroups">
+                  <ul class="list-unstyled d-flex flex-column gap-1 border-start ps-3 ms-2 mb-2">
+                    <li><a href="/services/ai-development/custom-ai-development/" class="offcanvas-sub-link py-1 d-block">Custom AI Development</a></li>
+                    <li><a href="/services/ai-development/ai-consultancy/" class="offcanvas-sub-link py-1 d-block">AI Consultancy</a></li>
+                  </ul>
+                </div>
+                <a href="/services/" class="offcanvas-sub-link py-2 d-block fw-semibold text-primary">Explore All Services &rarr;</a>
+              </div>
             </div>
           </li>
           <li>
@@ -415,193 +426,111 @@
       </div>
     </section>
 
+
     <!-- ==========================================================================
          SERVICES WE PROVIDE SECTION (STACKING SERVICE CARDS)
          ========================================================================== -->
-    <section class="services-provide-section py-60" id="services">
-      <div class="container">
 
-        <!-- Section Main Title -->
-        <h2 class="sec-title text-center mb-5" data-anim="blur-up">Service We Provide</h2>
 
-        <!-- Stacking Cards Container -->
-        <div class="services-stack-wrapper">
+    <section class="service-showcase service-showcase-scroller container" id="services" aria-label="Our services">
+      <div class="service-showcase-stick">
+        <div class="service-showcase-wrap container service-showcase-grid">
 
-          <!-- Card 1: Robotics & Industrial Automation -->
-          <div class="service-stack-card">
-            <div class="row align-items-center">
+          <!-- Left Content -->
+          <div class="service-showcase-left">
 
-              <!-- Icon Column -->
-              <div class="col-lg-2 col-md-2 col-3 text-center text-sm-start">
-                <div class="service-icon-box">
-                  <i class="fa-solid fa-robot"></i>
-                </div>
+            <div class="service-showcase-media">
+
+              <!-- Service 1: Robotics -->
+              <div class="service-showcase-slide on">
+                <div class="service-showcase-lottie" id="roboticsServiceLottie" aria-label="Animated industrial robotics" role="img"></div>
               </div>
 
-              <!-- Title Column -->
-              <div class="col-lg-3 col-md-3 col-9">
-                <h3 class="service-card-title">Robotics &amp; Industrial Automation</h3>
+              <!-- Service 2: Software -->
+              <div class="service-showcase-slide">
+                <div class="service-showcase-lottie" id="softwareServiceLottie" aria-label="Animated software dashboard with ERP modules" role="img"></div>
               </div>
 
-              <!-- Description Column -->
-              <div class="col-lg-6 col-md-6 col-10 mt-3 mt-md-0">
-                <p class="service-card-desc">
-                  Turnkey robotic workcells, 6-axis articulated robot arms, AGVs, robotic welding cells, and custom
-                  Special Purpose Machines (SPM) engineered to reduce cycle times and maximize shopfloor throughput.
-                </p>
+              <!-- Service 3: Hardware & Computer Vision -->
+              <div class="service-showcase-slide">
+                <div class="service-showcase-lottie" id="computerVisionServiceLottie" aria-label="Animated computer vision inspection" role="img"></div>
               </div>
 
-              <!-- Arrow Button Column -->
-              <div class="col-lg-1 col-md-1 col-2 text-end mt-3 mt-md-0">
-                <a href="/services/robotics-industrial-automation/" class="service-arrow-btn"
-                  aria-label="Explore Robotics &amp; Industrial Automation">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </a>
+              <!-- Service 4: AI -->
+              <div class="service-showcase-slide">
+                <div class="service-showcase-lottie" id="aiDevelopmentServiceLottie" aria-label="Animated AI neural network data flow" role="img"></div>
               </div>
 
             </div>
-          </div>
 
-          <!-- Card 2: Software Development -->
-          <div class="service-stack-card">
-            <div class="row align-items-center">
+            <!-- Service Descriptions -->
+            <div class="service-showcase-copy">
+              <p class="on">
+                We build robotic cells and automated lines that run around the clock,
+                <span>cutting cycle times, errors and downtime.</span>
+              </p>
 
-              <!-- Icon Column -->
-              <div class="col-lg-2 col-md-2 col-3 text-center text-sm-start">
-                <div class="service-icon-box">
-                  <i class="fa-solid fa-code"></i>
-                </div>
-              </div>
+              <p>
+                We engineer clean, scalable software, from dashboards to control systems,
+                <span>built to last and easy to maintain.</span>
+              </p>
 
-              <!-- Title Column -->
-              <div class="col-lg-3 col-md-3 col-9">
-                <h3 class="service-card-title">Software Development</h3>
-              </div>
+              <p>
+                We pair custom electronics with computer vision,
+                <span>so machines can see, measure and inspect with precision.</span>
+              </p>
 
-              <!-- Description Column -->
-              <div class="col-lg-6 col-md-6 col-10 mt-3 mt-md-0">
-                <p class="service-card-desc">
-                  Tailored manufacturing ERP software, Odoo ERP implementations, production MES systems, and industrial
-                  web and mobile applications designed to eliminate manual data entry and unify multi-plant operations.
-                </p>
-              </div>
-
-              <!-- Arrow Button Column -->
-              <div class="col-lg-1 col-md-1 col-2 text-end mt-3 mt-md-0">
-                <a href="/services/software-development/custom-erp-development/" class="service-arrow-btn"
-                  aria-label="Explore Software Development">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </a>
-              </div>
-
+              <p>
+                We train and ship AI models that solve real problems,
+                <span>from prediction to automation, reliable in production.</span>
+              </p>
             </div>
           </div>
 
-          <!-- Card 3: Hardware & Automation -->
-          <div class="service-stack-card">
-            <div class="row align-items-center">
+          <!-- Right Service List -->
+          <ul class="service-showcase-list">
+            <li>
+              <a class="service-showcase-row" href="#contact">
+                <span class="service-showcase-num"></span>
+                <span class="service-showcase-title">Robotics &amp; Industrial Automation</span>
+                <svg class="service-showcase-arr" width="22" height="22">
+                  <use href="#arrow" />
+                </svg>
+              </a>
+            </li>
 
-              <!-- Icon Column -->
-              <div class="col-lg-2 col-md-2 col-3 text-center text-sm-start">
-                <div class="service-icon-box">
-                  <i class="fa-solid fa-microchip"></i>
-                </div>
-              </div>
+            <li>
+              <a class="service-showcase-row" href="#contact">
+                <span class="service-showcase-num"></span>
+                <span class="service-showcase-title">Software Development</span>
+                <svg class="service-showcase-arr" width="22" height="22">
+                  <use href="#arrow" />
+                </svg>
+              </a>
+            </li>
 
-              <!-- Title Column -->
-              <div class="col-lg-3 col-md-3 col-9">
-                <h3 class="service-card-title">Hardware &amp; Automation</h3>
-              </div>
+            <li>
+              <a class="service-showcase-row" href="#contact">
+                <span class="service-showcase-num"></span>
+                <span class="service-showcase-title">Hardware &amp; Computer Vision</span>
+                <svg class="service-showcase-arr" width="22" height="22">
+                  <use href="#arrow" />
+                </svg>
+              </a>
+            </li>
 
-              <!-- Description Column -->
-              <div class="col-lg-6 col-md-6 col-10 mt-3 mt-md-0">
-                <p class="service-card-desc">
-                  Ruggedized sensor integration, weighbridge load cell telemetry, infrared thermal monitoring, and
-                  foundry Real-Time Casting (RTC) systems built for extreme industrial and high-heat environments.
-                </p>
-              </div>
+            <li>
+              <a class="service-showcase-row" href="#contact">
+                <span class="service-showcase-num"></span>
+                <span class="service-showcase-title">AI Development</span>
+                <svg class="service-showcase-arr" width="22" height="22">
+                  <use href="#arrow" />
+                </svg>
+              </a>
+            </li>
+          </ul>
 
-              <!-- Arrow Button Column -->
-              <div class="col-lg-1 col-md-1 col-2 text-end mt-3 mt-md-0">
-                <a href="/services/hardware-automation/" class="service-arrow-btn"
-                  aria-label="Explore Hardware &amp; Automation">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </a>
-              </div>
-
-            </div>
-          </div>
-
-          <!-- Card 4: Computer Vision -->
-          <div class="service-stack-card">
-            <div class="row align-items-center">
-
-              <!-- Icon Column -->
-              <div class="col-lg-2 col-md-2 col-3 text-center text-sm-start">
-                <div class="service-icon-box">
-                  <i class="fa-solid fa-computer"></i>
-                </div>
-              </div>
-
-              <!-- Title Column -->
-              <div class="col-lg-3 col-md-3 col-9">
-                <h3 class="service-card-title">Computer Vision</h3>
-              </div>
-
-              <!-- Description Column -->
-              <div class="col-lg-6 col-md-6 col-10 mt-3 mt-md-0">
-                <p class="service-card-desc">
-                  High-speed industrial machine vision systems, deep learning surface defect detection, non-contact
-                  dimensional metrology, and optical sorting running at live conveyor speeds up to 1,200 parts per
-                  minute.
-                </p>
-              </div>
-
-              <!-- Arrow Button Column -->
-              <div class="col-lg-1 col-md-1 col-2 text-end mt-3 mt-md-0">
-                <a href="/services/computer-vision/" class="service-arrow-btn" aria-label="Explore Computer Vision">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </a>
-              </div>
-
-            </div>
-          </div>
-
-          <!-- Card 5: AI Development -->
-          <div class="service-stack-card">
-            <div class="row align-items-center">
-
-              <!-- Icon Column -->
-              <div class="col-lg-2 col-md-2 col-3 text-center text-sm-start">
-                <div class="service-icon-box">
-                  <i class="fa-solid fa-brain"></i>
-                </div>
-              </div>
-
-              <!-- Title Column -->
-              <div class="col-lg-3 col-md-3 col-9">
-                <h3 class="service-card-title">AI Development</h3>
-              </div>
-
-              <!-- Description Column -->
-              <div class="col-lg-6 col-md-6 col-10 mt-3 mt-md-0">
-                <p class="service-card-desc">
-                  Applied machine learning models for vibration anomaly detection, predictive equipment maintenance,
-                  process yield optimization, and on-premise edge AI deployment to eliminate unplanned factory downtime.
-                </p>
-              </div>
-
-              <!-- Arrow Button Column -->
-              <div class="col-lg-1 col-md-1 col-2 text-end mt-3 mt-md-0">
-                <a href="/services/ai-development/" class="service-arrow-btn" aria-label="Explore AI Development">
-                  <i class="fa-solid fa-arrow-right"></i>
-                </a>
-              </div>
-
-            </div>
-          </div>
         </div>
-
       </div>
     </section>
 
@@ -611,23 +540,14 @@
          ========================================================================== -->
     <section class="faq-section py-60" id="faq">
       <div class="container">
-        <div class="row g-4 g-lg-5">
-
-          <!-- Left Column: Sticky Sidebar Header -->
-          <div class="col-lg-5">
-            <div class="faq-sidebar">
-
-
-              <!-- Section Heading -->
-              <h2 class="sec-title" data-anim="blur-up">
-                Frequently Asked <span>Questions</span>
-              </h2>
-
-            </div>
+        <div class="row g-4 g-lg-5 justify-content-center">
+          <div class="col-12 text-center">
+            <h2 class="sec-title faq-section-title" data-anim="blur-up">
+              Frequently Asked Questions
+            </h2>
           </div>
 
-          <!-- Right Column: Interactive Bootstrap Accordion -->
-          <div class="col-lg-7">
+          <div class="col-12 col-lg-10 col-xl-9">
             <div class="accordion custom-faq-accordion" id="weneuraFaqAccordion">
 
               <!-- FAQ Item 1 -->
@@ -713,6 +633,38 @@
             </div>
           </div>
 
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================================
+         TRUSTED BRANDS SECTION (GLOBAL PARTNER & CLIENT LOGOS)
+         ========================================================================== -->
+    <section class="trusted-brands-section py-60" id="trusted-brands">
+      <!-- <span class="trusted-brands-corner-label" aria-hidden="true">TRUST US</span> -->
+      <div class="container">
+        <div class="trusted-brands-header text-center">
+          <div class="sub-title justify-content-center mb-2">
+            <span class="tag-text">THEY TRUST US</span>
+          </div>
+          <h2 class="sec-title trusted-brands-title text-white" data-anim="blur-up">
+            Global leading brands have placed<br class="d-none d-md-inline">
+            their trust in <span>Weneura</span>
+          </h2>
+        </div>
+
+        <div class="trusted-brands-grid">
+          <div class="trusted-brand-card">
+            <img src="/assets/img/Google.png" alt="Google" loading="lazy">
+          </div>
+          <div class="trusted-brand-card">
+            <img src="/assets/img/microsoft.png" alt="Microsoft" loading="lazy">
+          </div>
+          <div class="trusted-brand-card">
+            <img src="/assets/img/Tata_Consultancy_Services_old_logo.svg.webp" alt="Tata Consultancy Services"
+              loading="lazy">
+          </div>
         </div>
       </div>
     </section>
@@ -856,94 +808,18 @@
     <!-- ==========================================================================
          RECENT POSTS / BLOG SECTION (INTERACTIVE HOVER CARDS)
          ========================================================================== -->
-    <section class="py-60" id="blog">
-      <div class="recent-posts-section py-60">
-        <div class="container">
-
-          <!-- Section Header Row -->
-          <div class="row align-items-end recent-posts-header g-3">
-            <div class="col-md-8">
-
-              <h2 class="sec-title" data-anim="blur-up">
-                Insights &amp; <span>Articles</span>
-              </h2>
-            </div>
-            <div class="col-md-4 text-md-end">
-              <a href="/blog/" class="view-all-posts-btn">
-                View All Articles <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
+    <section class="py-60 home-insights-section" id="blog" hidden>
+      <div class="container">
+        <div class="row align-items-end g-3 home-insights-heading">
+          <div class="col-md-8">
+            <h2 class="sec-title" data-anim="blur-up">Insights &amp; Articles</h2>
           </div>
-
-          <!-- Posts Grid Row -->
-          <div class="row g-4">
-
-            <!-- Post Card 1 -->
-            <div class="col-lg-6 col-md-6">
-              <article class="card border-0 h-100 recent-post-card">
-                <div class="post-card-thumb position-relative overflow-hidden">
-                  <a href="/blog/human-centric-artificial-intelligence/">
-                    <img src="/assets/img/post-default.png" alt="Human-Centric Artificial Intelligence in Industry"
-                      class="img-fluid w-100 post-img" loading="lazy">
-                  </a>
-                  <span class="badge post-badge position-absolute">Industrial AI</span>
-                </div>
-                <div class="card-body post-card-body d-flex flex-column">
-                  <h3 class="card-title post-title">
-                    <a href="/blog/human-centric-artificial-intelligence/" class="text-decoration-none post-title-link">
-                      Human-Centric Artificial Intelligence in Industry
-                    </a>
-                  </h3>
-                  <p class="card-text post-excerpt">
-                    How human-in-the-loop AI and operator-assisted automation empower workers and drive zero-defect
-                    manufacturing.
-                  </p>
-                  <div class="mt-auto">
-                    <a href="/blog/human-centric-artificial-intelligence/"
-                      class="post-read-link text-decoration-none d-inline-flex align-items-center">
-                      <span class="post-indicator-mark me-2"></span>
-                      <span>Read Article</span>
-                    </a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <!-- Post Card 2 -->
-            <div class="col-lg-6 col-md-6">
-              <article class="card border-0 h-100 recent-post-card">
-                <div class="post-card-thumb position-relative overflow-hidden">
-                  <a href="/blog/ai-odyssey-logic-gates-to-learning-machines/">
-                    <img src="/assets/img/post-default.png"
-                      alt="AI Odyssey: The Journey from Logic Gates to Learning Machines"
-                      class="img-fluid w-100 post-img" loading="lazy">
-                  </a>
-                  <span class="badge post-badge position-absolute">Machine Learning</span>
-                </div>
-                <div class="card-body post-card-body d-flex flex-column">
-                  <h3 class="card-title post-title">
-                    <a href="/blog/ai-odyssey-logic-gates-to-learning-machines/"
-                      class="text-decoration-none post-title-link">
-                      AI Odyssey: The Journey from Logic Gates to Learning Machines
-                    </a>
-                  </h3>
-                  <p class="card-text post-excerpt">
-                    From early boolean logic gates to modern deep learning models, explore the evolution transforming
-                    industrial intelligence.
-                  </p>
-                  <div class="mt-auto">
-                    <a href="/blog/ai-odyssey-logic-gates-to-learning-machines/"
-                      class="post-read-link text-decoration-none d-inline-flex align-items-center">
-                      <span class="post-indicator-mark me-2"></span>
-                      <span>Read Article</span>
-                    </a>
-                  </div>
-                </div>
-              </article>
-            </div>
-
+          <div class="col-md-4 text-md-end">
+            <a href="/blog/" class="view-all-posts-btn">View All Articles <i class="fa-solid fa-arrow-right"></i></a>
           </div>
         </div>
+
+        <div class="row g-4" id="homeInsightsGrid"></div>
       </div>
     </section>
 
@@ -1262,6 +1138,256 @@
       // Initial active dot sync
       updateActiveDot();
     });
+
+    const roboticsServiceLottie = document.getElementById('roboticsServiceLottie');
+    if (roboticsServiceLottie && typeof lottie !== 'undefined') {
+      lottie.loadAnimation({
+        container: roboticsServiceLottie,
+        renderer: 'svg',
+        loop: true,
+        autoplay: true,
+        path: '/assets/img/robostics.json'
+      });
+    }
+
+    const softwareServiceLottie = document.getElementById('softwareServiceLottie');
+    if (softwareServiceLottie && typeof lottie !== 'undefined') {
+      lottie.loadAnimation({
+        container: softwareServiceLottie,
+        renderer: 'svg',
+        loop: true,
+        autoplay: true,
+        path: '/assets/img/Software_Dashboard_with_ERP_Modules_v2.json'
+      });
+    }
+
+    const computerVisionServiceLottie = document.getElementById('computerVisionServiceLottie');
+    if (computerVisionServiceLottie && typeof lottie !== 'undefined') {
+      lottie.loadAnimation({
+        container: computerVisionServiceLottie,
+        renderer: 'svg',
+        loop: true,
+        autoplay: true,
+        path: '/assets/img/computer-vision.json'
+      });
+    }
+
+    const aiDevelopmentServiceLottie = document.getElementById('aiDevelopmentServiceLottie');
+    if (aiDevelopmentServiceLottie && typeof lottie !== 'undefined') {
+      lottie.loadAnimation({
+        container: aiDevelopmentServiceLottie,
+        renderer: 'svg',
+        loop: true,
+        autoplay: true,
+        path: '/assets/img/AI_Neural_Network_Data_Flow_v1.json'
+      });
+    }
+
+    // Load latest 3 blogs for Insights & Articles section
+    (async function loadHomeInsights() {
+      const section = document.getElementById('blog');
+      const grid = document.getElementById('homeInsightsGrid');
+      if (!grid) return;
+
+      const API_URL = location.hostname.endsWith('weneurafuturetech.com')
+        ? 'https://api.weneurafuturetech.com/api'
+        : `${location.protocol}//${location.hostname}:8000/api`;
+      const DEFAULT_IMG = '/assets/img/post-default.png';
+
+      function esc(str) {
+        return String(str ?? '').replace(/[&<>"']/g, ch => ({
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        }[ch]));
+      }
+
+      try {
+        const res = await fetch(`${API_URL}/blogs`, { headers: { Accept: 'application/json' } });
+        if (!res.ok) return;
+        const json = await res.json();
+        const posts = Array.isArray(json.data) ? json.data.slice(0, 3) : [];
+        if (posts.length === 0) return;
+
+        grid.innerHTML = posts.map(blog => {
+          const slug = blog.slug || blog.id;
+          const link = `/blog/blog-details/?slug=${encodeURIComponent(slug)}`;
+          const category = (blog.category_title || 'BLOG').toUpperCase();
+          return `
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 home-insight-card">
+              <div class="home-insight-art">
+                <img class="home-insight-image" src="${esc(blog.image || DEFAULT_IMG)}"
+                  alt="${esc(blog.title)}" loading="lazy">
+              </div>
+              <div class="card-body home-insight-body">
+                <p class="home-insight-category">${esc(category)}</p>
+                <h3 class="card-title">
+                  <a class="stretched-link" href="${esc(link)}">${esc(blog.title)}</a>
+                </h3>
+                <p class="home-insight-description">${esc(blog.short_description || '')}</p>
+              </div>
+            </article>
+          </div>`;
+        }).join('');
+        section.hidden = false;
+      } catch (err) {
+        console.warn('Home insights load warning:', err);
+      }
+    })();
+
+
+
+    (function () {
+
+      const scroller = document.getElementById("services");
+
+      const items = Array.from(
+        scroller.querySelectorAll(".service-showcase-list li")
+      );
+
+      const rows = items.map(item =>
+        item.querySelector(".service-showcase-row")
+      );
+
+      const slides = Array.from(
+        scroller.querySelectorAll(".service-showcase-slide")
+      );
+
+      const copies = Array.from(
+        scroller.querySelectorAll(".service-showcase-copy p")
+      );
+
+      const totalItems = items.length;
+
+      let current = -1;
+      let ticking = false;
+
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+
+      // Set scroll height based on service count
+      scroller.style.setProperty("--service-count", totalItems);
+
+      // Generate service numbers automatically
+      rows.forEach((row, index) => {
+          row.querySelector(".service-showcase-num").textContent =
+          "(" + String(index + 1).padStart(2, "0") + ")";
+      });
+
+      // Change active service
+      function setActive(index) {
+
+        if (index === current) return;
+
+        current = index;
+
+        items.forEach((item, i) => {
+
+          item.classList.toggle("on", i === index);
+
+          item.classList.toggle(
+            "prev",
+            i === index - 1
+          );
+
+        });
+
+        rows.forEach((row, i) => {
+
+          if (i === index) {
+            row.setAttribute("aria-current", "true");
+          } else {
+            row.removeAttribute("aria-current");
+          }
+
+        });
+
+        slides.forEach((slide, i) => {
+          slide.classList.toggle("on", i === index);
+        });
+
+        copies.forEach((copy, i) => {
+          copy.classList.toggle("on", i === index);
+        });
+
+      }
+
+      // Calculate active service based on scroll position
+      function update() {
+
+        ticking = false;
+
+        const rect = scroller.getBoundingClientRect();
+
+        const total = rect.height - window.innerHeight;
+
+        const progress = total > 0
+          ? Math.min(1, Math.max(0, -rect.top / total))
+          : 0;
+
+        const activeIndex = Math.min(
+          totalItems - 1,
+          Math.floor(progress * totalItems)
+        );
+
+        setActive(activeIndex);
+
+      }
+
+      // Optimize scroll event
+      function onScroll() {
+
+        if (!ticking) {
+
+          ticking = true;
+
+          requestAnimationFrame(update);
+
+        }
+
+      }
+
+      // Click service to scroll to its section
+      rows.forEach((row, index) => {
+
+        row.addEventListener("click", function (event) {
+
+          // Active service follows its link
+          if (index === current) return;
+
+          event.preventDefault();
+
+          const total =
+            scroller.offsetHeight - window.innerHeight;
+
+          const top =
+            scroller.getBoundingClientRect().top +
+            window.scrollY;
+
+          const targetPosition =
+            top + total * ((index + 0.5) / totalItems);
+
+          window.scrollTo({
+            top: targetPosition,
+            behavior: reduceMotion ? "auto" : "smooth"
+          });
+
+        });
+
+      });
+
+      // Scroll and resize listeners
+      window.addEventListener("scroll", onScroll, {
+        passive: true
+      });
+
+      window.addEventListener("resize", onScroll);
+
+      // Initial state
+      update();
+
+    })();
+
   </script>
 </body>
 

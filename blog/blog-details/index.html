@@ -42,16 +42,6 @@
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/responsive.css">
 
-  <style>
-    .text-orange {
-      color: #ee7843 !important;
-    }
-
-    .py-60 {
-      padding-top: 60px;
-      padding-bottom: 60px;
-    }
-  </style>
 </head>
 
 <body class="light-theme">
@@ -67,7 +57,10 @@
         <!-- Left Column: Brand Logo -->
         <div class="d-flex align-items-center">
           <a class="navbar-brand m-0" href="/">
-            <img src="/assets/img/brand/logo-weneurafuturetech-dark.webp" alt="Weneura Futuretech" class="header-logo">
+            <img src="/assets/img/brand/logo-weneurafuturetech-light.webp" alt="Weneura Futuretech"
+              class="header-logo header-logo-light">
+            <img src="/assets/img/brand/logo-weneurafuturetech-dark.webp" alt=""
+              class="header-logo header-logo-dark">
           </a>
         </div>
 
@@ -124,7 +117,7 @@
     <!-- MEGA DROPDOWN MENU (5 Core Engineering Divisions) -->
     <div class="mega-dropdown-menu" id="servicesMegaMenu" role="dialog" aria-label="Services menu" aria-hidden="true">
       <div class="container">
-        <div class="row g-3 g-lg-4">
+        ﻿<div class="row g-3 g-lg-4">
 
           <!-- 1. Robotics & Industrial Automation -->
           <div class="col-lg col-md-6 mega-col-block">
@@ -156,52 +149,35 @@
                   Development</a></li>
               <li><a href="/services/software-development/odoo-erp-development/" class="mega-item-link">Odoo ERP
                   Development &amp; Implementation</a></li>
-              <li><a href="/services/software-development/mobile-application-development/" class="mega-item-link">App Development</a></li>
-              
+              <li><a href="/services/software-development/mobile-application-development/" class="mega-item-link">App
+                  Development</a></li>
+
             </ul>
           </div>
 
           <!-- 3. Hardware & Automation -->
           <div class="col-lg col-md-6 mega-col-block">
             <a href="/services/hardware-automation/" class="mega-category-title text-decoration-none d-block">Hardware
-              &amp; Automation</a>
+              &amp; Computer Vision</a>
             <div class="mega-category-line"></div>
             <ul class="list-unstyled mb-0 d-flex flex-column gap-1">
-              <li><a href="/services/hardware-automation/" class="mega-item-link">Weight Scale Sensors</a></li>
-              <li><a href="/services/hardware-automation/" class="mega-item-link">IR Sensor Solutions</a></li>
-              <li><a href="/services/hardware-automation/" class="mega-item-link">Thermal Sensor Solutions</a></li>
-              <li><a href="/services/hardware-automation/" class="mega-item-link">RTC Solutions for Casting
-                  Industries</a></li>
-              <li><a href="/services/hardware-automation/" class="mega-item-link">Custom Industrial Automation</a></li>
-              <li><a href="/services/hardware-automation/" class="mega-item-link">Custom Sensor Development for
-                  Manufacturing</a></li>
-            </ul>
-          </div>
+              <li><a href="/services/hardware-computer-vision/object-detection/" class="mega-item-link">Object
+                  Detection</a></li>
+              <li><a href="/services/hardware-computer-vision/sensor-solutions/" class="mega-item-link">Sensor Solutions</a></li>
 
-          <!-- 4. Computer Vision -->
-          <div class="col-lg col-md-6 mega-col-block">
-            <a href="/services/computer-vision/" class="mega-category-title text-decoration-none d-block">Computer
-              Vision</a>
-            <div class="mega-category-line"></div>
-            <ul class="list-unstyled mb-0 d-flex flex-column gap-1">
-              <li><a href="/services/computer-vision/" class="mega-item-link">High-Speed Camera Integration</a></li>
-              <li><a href="/services/computer-vision/" class="mega-item-link">Object Detection</a></li>
-              <li><a href="/services/computer-vision/" class="mega-item-link">Object Counting</a></li>
-              <li><a href="/services/computer-vision/" class="mega-item-link">Automated Quality Inspection</a></li>
-              <li><a href="/services/computer-vision/" class="mega-item-link">Industrial Visual Inspection Systems</a>
-              </li>
             </ul>
           </div>
 
           <!-- 5. AI Development -->
           <div class="col-lg col-md-6 mega-col-block">
-            <span class="mega-category-title text-decoration-none d-block">AI Development</span>
+            <div class="mega-category-title text-decoration-none d-block">AI
+              Development</div>
             <div class="mega-category-line"></div>
             <ul class="list-unstyled mb-0 d-flex flex-column gap-1">
-              <li><a href="/services/ai-development/custom-AI-development/" class="mega-item-link">Custom AI Development</a></li>
+              <li><a href="/services/ai-development/custom-ai-development/" class="mega-item-link">Custom AI
+                  Development</a></li>
               <li><a href="/services/ai-development/ai-consultancy" class="mega-item-link">AI Consultancy</a></li>
-              <li><a href="/services/ai-development/custom-AI-development/" class="mega-item-link">Manufacturing AI Solutions</a></li>
-              <li><a href="/services/ai-development/custom-AI-development/" class="mega-item-link">AI-Powered Industrial Automation</a></li>
+
             </ul>
           </div>
 
@@ -247,28 +223,56 @@
             </a>
           </li>
           <li>
-            <a href="/services/"
-              class="offcanvas-nav-link d-flex align-items-center justify-content-between py-2 text-decoration-none"
-              data-bs-toggle="collapse" data-bs-target="#offcanvasServicesSubmenu" aria-expanded="false" role="button">
-              <span>Services</span>
-              <i class="bi bi-chevron-down small text-muted offcanvas-chevron"></i>
+            <a href="#" class="offcanvas-nav-link d-flex align-items-center justify-content-between py-2 text-decoration-none"
+              data-bs-toggle="collapse" data-bs-target="#offcanvasServicesSubmenu" aria-expanded="false"
+              aria-controls="offcanvasServicesSubmenu" role="button">
+              <span>Services</span><i class="bi bi-chevron-down small text-muted offcanvas-chevron"></i>
             </a>
             <div class="collapse offcanvas-submenu ps-3 pe-1 pt-1 pb-2" id="offcanvasServicesSubmenu">
-              <ul class="list-unstyled d-flex flex-column gap-1 mb-0 border-start ps-3 mt-1">
-                <li><a href="/services/" class="offcanvas-sub-link py-1 d-block fw-semibold text-primary">Explore All
-                    Services &rarr;</a></li>
-                <li><a href="/services/robotics-industrial-automation/"
-                    class="offcanvas-sub-link py-1 d-block text-secondary">Robotics &amp; Industrial Automation</a></li>
-                <li><a href="/services/software-development/custom-erp-development/"
-                    class="offcanvas-sub-link py-1 d-block text-secondary">Custom ERP Development</a></li>
-                <li><a href="/services/software-development/odoo-erp-development/"
-                    class="offcanvas-sub-link py-1 d-block text-secondary">Odoo ERP Development</a></li>
-                <li><a href="/services/hardware-automation/"
-                    class="offcanvas-sub-link py-1 d-block text-secondary">Hardware &amp; Automation</a></li>
-                <li><a href="/services/computer-vision/" class="offcanvas-sub-link py-1 d-block text-secondary">Computer
-                    Vision</a></li>
-                <li><a href="/services/ai-development/custom-AI-development/" class="offcanvas-sub-link py-1 d-block text-secondary">Custom AI Development</a></li>
-              </ul>
+              <div id="offcanvasServiceGroups" class="offcanvas-service-groups">
+                <button class="offcanvas-sub-link offcanvas-service-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#offcanvasRoboticsSubmenu" aria-expanded="false" aria-controls="offcanvasRoboticsSubmenu">
+                  <span>Robotics &amp; Industrial Automation</span><i class="bi bi-chevron-down offcanvas-service-chevron"></i>
+                </button>
+                <div class="collapse" id="offcanvasRoboticsSubmenu" data-bs-parent="#offcanvasServiceGroups">
+                  <ul class="list-unstyled d-flex flex-column gap-1 border-start ps-3 ms-2 mb-2">
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">6-Axis Robotic Systems</a></li>
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">Automated Guided Vehicles (AGVs)</a></li>
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">Robotic Welding Systems</a></li>
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">Collaborative Robots (Cobots)</a></li>
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">Robotic Palletizing Systems</a></li>
+                    <li><a href="/services/robotics-industrial-automation/" class="offcanvas-sub-link py-1 d-block">Special Purpose Machines (SPM)</a></li>
+                  </ul>
+                </div>
+                <button class="offcanvas-sub-link offcanvas-service-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#offcanvasSoftwareSubmenu" aria-expanded="false" aria-controls="offcanvasSoftwareSubmenu">
+                  <span>Software Development</span><i class="bi bi-chevron-down offcanvas-service-chevron"></i>
+                </button>
+                <div class="collapse" id="offcanvasSoftwareSubmenu" data-bs-parent="#offcanvasServiceGroups">
+                  <ul class="list-unstyled d-flex flex-column gap-1 border-start ps-3 ms-2 mb-2">
+                    <li><a href="/services/software-development/custom-erp-development/" class="offcanvas-sub-link py-1 d-block">Custom ERP Development</a></li>
+                    <li><a href="/services/software-development/odoo-erp-development/" class="offcanvas-sub-link py-1 d-block">Odoo ERP Development</a></li>
+                    <li><a href="/services/software-development/mobile-application-development/" class="offcanvas-sub-link py-1 d-block">App Development</a></li>
+                  </ul>
+                </div>
+                <button class="offcanvas-sub-link offcanvas-service-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#offcanvasHardwareSubmenu" aria-expanded="false" aria-controls="offcanvasHardwareSubmenu">
+                  <span>Hardware &amp; Computer Vision</span><i class="bi bi-chevron-down offcanvas-service-chevron"></i>
+                </button>
+                <div class="collapse" id="offcanvasHardwareSubmenu" data-bs-parent="#offcanvasServiceGroups">
+                  <ul class="list-unstyled d-flex flex-column gap-1 border-start ps-3 ms-2 mb-2">
+                    <li><a href="/services/hardware-computer-vision/object-detection/" class="offcanvas-sub-link py-1 d-block">Object Detection</a></li>
+                    <li><a href="/services/hardware-computer-vision/sensor-solutions/" class="offcanvas-sub-link py-1 d-block">Sensor Solutions</a></li>
+                  </ul>
+                </div>
+                <button class="offcanvas-sub-link offcanvas-service-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#offcanvasAiSubmenu" aria-expanded="false" aria-controls="offcanvasAiSubmenu">
+                  <span>AI Development</span><i class="bi bi-chevron-down offcanvas-service-chevron"></i>
+                </button>
+                <div class="collapse" id="offcanvasAiSubmenu" data-bs-parent="#offcanvasServiceGroups">
+                  <ul class="list-unstyled d-flex flex-column gap-1 border-start ps-3 ms-2 mb-2">
+                    <li><a href="/services/ai-development/custom-ai-development/" class="offcanvas-sub-link py-1 d-block">Custom AI Development</a></li>
+                    <li><a href="/services/ai-development/ai-consultancy/" class="offcanvas-sub-link py-1 d-block">AI Consultancy</a></li>
+                  </ul>
+                </div>
+                <a href="/services/" class="offcanvas-sub-link py-2 d-block fw-semibold text-primary">Explore All Services &rarr;</a>
+              </div>
             </div>
           </li>
           <li>
@@ -303,85 +307,39 @@
     <!-- ==========================================================================
          1. BLOG ARTICLE HERO HEADER (ACJON BLOG-DETAILS-2 MATCHED)
          ========================================================================== -->
-    <section class="blog-details-hero-section py-60">
-      <div class="container">
-        <div class="text-center mx-auto" style="max-width: 880px;">
-
-          <!-- Main Article Title -->
-          <h1 class="blog-details-title mb-4" id="blogTitle">Loading…</h1>
-
-          <!-- Article Meta Bar (Author, Date, Reading Time) -->
-          <div
-            class="blog-details-meta d-flex align-items-center justify-content-center flex-wrap gap-3 pb-3 border-bottom">
-            <!-- Author -->
-            <div class="d-flex align-items-center gap-2">
-              <img src="/assets/img/author-avatar-1.jpg" alt="Siddharth Varsani" class="rounded-circle"
-                style="width: 36px; height: 36px; object-fit: cover; border: 2px solid #ee7843;">
-              <span class="small fw-semibold text-dark">Siddharth Varsani</span>
-            </div>
-            <span class="text-muted d-none d-sm-inline">•</span>
-            <!-- Date -->
-            <div class="small text-secondary">
-              <i class="bi bi-calendar3 me-1 text-orange"></i> <span id="blogDate"></span>
-            </div>
-            <span class="text-muted d-none d-sm-inline">•</span>
-            <!-- Reading Time -->
-            <div class="small text-secondary">
-              <i class="bi bi-clock me-1 text-orange"></i> <span id="blogReadTime"></span>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Featured Banner Image -->
-        <div class="blog-details-banner mt-5 mx-auto" style="max-width: 980px;">
-          <img id="blogBanner" src="/assets/img/post-default.png" alt=""
-            class="blog-details-banner-img img-fluid shadow-sm">
-        </div>
-
+    <section class="blog-details-hero-section">
+      <div class="blog-details-banner" aria-hidden="true">
+        <img id="blogBanner" src="/assets/img/post-default.png" alt="" class="blog-details-banner-img">
+        <div class="blog-details-hero-scrim"></div>
       </div>
-    </section>
-
-    <!-- ==========================================================================
-         2. BLOG ARTICLE EDITORIAL BODY CONTENT (ACJON TYPOGRAPHY & LAYOUT)
-         Plain <h2>, <h4>, <p>, <ul>, <li> inside .blog-content are automatically
-         styled by CSS so K-Editor/CKEditor output requires ZERO extra classes!
-         ========================================================================== -->
-    <section class="blog-details-content-section py-60 pt-0">
-      <div class="container">
-        <div class="blog-details-body mx-auto">
-
-          <!-- Article Content -->
-          <p class="blog-lead" id="blogLead"></p>
-
-          <div class="blog-content" id="blogContent"></div>
-
+      <div class="container blog-details-hero-content">
+        <div class="blog-details-hero-copy">
+          <h1 class="blog-details-title" id="blogTitle">Loading article…</h1>
         </div>
       </div>
     </section>
 
-    <!-- ==========================================================================
-         3. RELATED ARTICLES SECTION (WITH OVERLAY CARDS)
-         ========================================================================== -->
-    <section class="blog-related-section py-60"
-      style="background-color: var(--theme-bg-subtle, #fafafa); border-top: 1px solid var(--theme-border, rgba(0,0,0,0.06));">
+    <nav class="blog-details-breadcrumb" aria-label="Breadcrumb">
       <div class="container">
+        <ol class="blog-breadcrumb-list">
+          <li><a href="/">Home</a></li>
+          <li class="blog-breadcrumb-separator" aria-hidden="true">›</li>
+          <li><a href="/blog/">Blog</a></li>
+          <li id="blogBreadcrumbCategorySeparator" class="blog-breadcrumb-separator" aria-hidden="true">›</li>
+          <li id="blogBreadcrumbCategory" class="blog-breadcrumb-category">Category</li>
+          <li id="blogBreadcrumbTitleSeparator" class="blog-breadcrumb-separator" aria-hidden="true">›</li>
+          <li id="blogBreadcrumbTitle" class="blog-breadcrumb-current" aria-current="page">Article</li>
+        </ol>
+      </div>
+    </nav>
 
-        <!-- Section Title -->
-        <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-5">
-          <div>
-            <h2 class="sec-title display-6 fw-bold text-dark mb-0">
-              You Might Also <span class="text-orange">Like</span>
-            </h2>
-          </div>
-          <a href="/blog/" class="btn btn-outline-dark rounded-pill px-4 py-2 small fw-semibold">
-            All Articles <i class="bi bi-arrow-right ms-1"></i>
-          </a>
-        </div>
-
-        <!-- 3 Overlay Cards Row -->
-        <div class="row g-4" id="relatedBlogs"></div>
-
+    <section class="blog-details-preview-section">
+      <div class="container">
+        <article class="blog-details-preview-content">
+          <p class="blog-details-preview-label" id="blogContentLabel"></p>
+          <p class="blog-details-preview-lead" id="blogLead"></p>
+          <div class="blog-details-article-content" id="blogContent"></div>
+        </article>
       </div>
     </section>
 

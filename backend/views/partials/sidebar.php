@@ -4,8 +4,6 @@ $menu = [
     'career'     => ['Career',      '/admin/career',     'ti-briefcase'],
     'blog_category' => ['Blog Category', '/admin/blog-category', 'ti-category'],
     'blogs'      => ['Blogs',       '/admin/blog',      'ti-clipboard-text'],
-    'service_category' => ['Service Category', '/admin/service-category', 'ti-category'],
-    'service' => ['Service', '/admin/service', 'ti-briefcase'],
 ];
 $activeMenu = $activeMenu ?? '';
 ?>

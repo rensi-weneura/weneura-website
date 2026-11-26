@@ -5,8 +5,7 @@ use App\Controllers\AuthController;
 use App\Controllers\DashboardController;
 use App\Controllers\BlogCategoryController;
 use App\Controllers\BlogController;
-use App\Controllers\ServiceCategoryController;
-use App\Controllers\ServiceController;
+use App\Controllers\CareerController;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\GuestMiddleware;
 
@@ -38,20 +37,11 @@ $router->post('/admin/blog/edit/{id}',    [BlogController::class, 'update'], $au
 $router->post('/admin/blog/status',       [BlogController::class, 'updateStatus'], $auth);
 $router->post('/admin/blog/delete/{id}',  [BlogController::class, 'destroy'], $auth);
 
-$router->get('/admin/service-category',               [ServiceCategoryController::class, 'index'], $auth);
-$router->get('/admin/service-category/data',          [ServiceCategoryController::class, 'data'], $auth);
-$router->get('/admin/service-category/add',           [ServiceCategoryController::class, 'create'], $auth);
-$router->post('/admin/service-category/add',          [ServiceCategoryController::class, 'store'], $auth);
-$router->get('/admin/service-category/edit/{id}',     [ServiceCategoryController::class, 'edit'], $auth);
-$router->post('/admin/service-category/edit/{id}',    [ServiceCategoryController::class, 'update'], $auth);
-$router->post('/admin/service-category/status',       [ServiceCategoryController::class, 'updateStatus'], $auth);
-$router->post('/admin/service-category/delete/{id}',  [ServiceCategoryController::class, 'destroy'], $auth);
-
-$router->get('/admin/service',               [ServiceController::class, 'index'], $auth);
-$router->get('/admin/service/data',          [ServiceController::class, 'data'], $auth);
-$router->get('/admin/service/add',           [ServiceController::class, 'create'], $auth);
-$router->post('/admin/service/add',          [ServiceController::class, 'store'], $auth);
-$router->get('/admin/service/edit/{id}',     [ServiceController::class, 'edit'], $auth);
-$router->post('/admin/service/edit/{id}',    [ServiceController::class, 'update'], $auth);
-$router->post('/admin/service/status',       [ServiceController::class, 'updateStatus'], $auth);
-$router->post('/admin/service/delete/{id}',  [ServiceController::class, 'destroy'], $auth);
+$router->get('/admin/career',               [CareerController::class, 'index'], $auth);
+$router->get('/admin/career/data',          [CareerController::class, 'data'], $auth);
+$router->get('/admin/career/add',           [CareerController::class, 'create'], $auth);
+$router->post('/admin/career/add',          [CareerController::class, 'store'], $auth);
+$router->get('/admin/career/edit/{id}',     [CareerController::class, 'edit'], $auth);
+$router->post('/admin/career/edit/{id}',    [CareerController::class, 'update'], $auth);
+$router->post('/admin/career/status',       [CareerController::class, 'updateStatus'], $auth);
+$router->post('/admin/career/delete/{id}',  [CareerController::class, 'destroy'], $auth);
